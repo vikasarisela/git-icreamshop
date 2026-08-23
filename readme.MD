@@ -1,5 +1,5 @@
 # Git Icecream shop d
 
-# added choclate flavour
+# added
 # added sugar
 # added milk
